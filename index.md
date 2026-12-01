@@ -51,7 +51,7 @@ An automated, single-command Infrastructure as Code (IaC) project deploying **Ta
 - **Tech**: AWS (VPC, EC2, RDS PostgreSQL 16, Security Groups), Terraform, Linux (Ubuntu 24.04), Docker Compose v2, Nginx, Certbot.
 - 🔗 [Check out the Repo](https://github.com/nlholm/taiga-aws-iac-demo) | [App Stack Repo](https://github.com/nlholm/taiga-aws-iac-app)
 
-### 🤖 Incus & Ansible: Automated LEMP Stack Deployment
+### 🤖 Incus & Ansible: Modular LEMP Stack Provisioning
 
 A comprehensive Infrastructure as Code (IaC) project demonstrating modern server automation. This project uses **Ansible** to provision fully functional WordPress environments inside isolated **Incus** system containers.
 
@@ -60,7 +60,7 @@ A comprehensive Infrastructure as Code (IaC) project demonstrating modern server
 - **Tech**: Linux (Debian 12), Incus (LXC), Ansible, Nginx, MariaDB, PHP-FPM, WordPress.
 - 🔗 [Check out the Repo](https://github.com/nlholm/incus-ansible-lemp-demo)
 
-### 🐳 Docker & SaltStack: Automated Load-Balanced Web Cluster
+### 🐳 Docker & SaltStack: Load-Balanced Web Cluster
 
 A hands-on demonstration of automated infrastructure. This project provisions a virtual environment using **Vagrant** and **SaltStack** to deploy a cluster of **Docker** containers behind an **Nginx** load balancer.
 
