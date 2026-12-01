@@ -42,7 +42,7 @@ Based in Helsinki, Finland, I'm Niina Holmroos, a Business IT student at Haaga-H
 
 ## 📂 Projects
 
-### ☁️ AWS & Terraform: 3-Tier Taiga Deployment (IaC)
+### ☁️ AWS & Terraform: 3-Tier Taiga Deployment
 
 An automated, single-command Infrastructure as Code (IaC) project deploying **Taiga** (an open-source agile project management platform) on **AWS**. Built with **Terraform**, **Docker Compose v2**, and **Amazon RDS PostgreSQL 16**, it showcases production-minded 3-tier cloud architecture, network isolation, and cost-conscious cloud design.
 
