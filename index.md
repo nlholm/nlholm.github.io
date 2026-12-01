@@ -46,10 +46,10 @@ Based in Helsinki, Finland, I'm Niina Holmroos, a Business IT student at Haaga-H
 
 An automated, single-command Infrastructure as Code (IaC) project deploying **Taiga** (an open-source agile project management platform) on **AWS**. Built with **Terraform**, **Docker Compose v2**, and **Amazon RDS PostgreSQL 16**, it showcases production-minded 3-tier cloud architecture, network isolation, and cost-conscious cloud design.
 
-- **Key Features**: Private RDS subnets with Security Group chaining and enforced SSL/TLS (`PGSSLMODE=require`), automated zero-cost HTTPS via `nip.io` and Let's Encrypt, dynamic secret generation, and a refactored upstream Docker stack.
+- **Key Features**: Private RDS subnets with Security Group chaining and enforced SSL/TLS (PGSSLMODE=require), automated zero-cost HTTPS via nip.io and Let's Encrypt, dynamic secret generation, and a refactored upstream Docker stack.
 - **Outcome**: Provisions 21 AWS resources end-to-end with a single command and zero manual Console configuration (no ClickOps), while keeping estimated 24/7 baseline costs at ~$55.96/month.
 - **Tech**: AWS (VPC, EC2, RDS PostgreSQL 16, Security Groups), Terraform, Linux (Ubuntu 24.04), Docker Compose v2, Nginx, Certbot.
-- 🔗 [Check out the Repo](https://github.com/nlholm/taiga-aws-iac-demo) | [App Stack Repo](https://github.com/nlholm/taiga-aws-iac-app)
+- 🔗 [Check out the Repo](https://github.com/nlholm/taiga-aws-iac-demo) and the [App Stack Repo](https://github.com/nlholm/taiga-aws-iac-app)
 
 ### 🤖 Incus & Ansible: Modular LEMP Stack Provisioning
 
